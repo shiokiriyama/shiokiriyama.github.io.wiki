@@ -1,1 +1,1 @@
-- [Tips](https://github.com/shiokiriyama/shiokiriyama.github.io/wiki/Tips)
+- [Test](https://github.com/shiokiriyama/shiokiriyama.github.io/wiki/Test)
