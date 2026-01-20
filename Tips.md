@@ -1,4 +1,14 @@
-# Command
+Windows Run
+
+- calc
+- cmd
+- control
+- msinfo32
+- regedit
+- sysdm.cpl
+- taskmgr
+
+Command
 
 - certutil [-hashfile] (file_path) [hash_algorithm]
 - chcp [437][932]
