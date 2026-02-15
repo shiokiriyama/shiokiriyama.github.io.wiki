@@ -1,4 +1,4 @@
-### Windows Run
+## Windows Run
 
 - `calc`: 電卓
 - `certmgr`: 証明書
@@ -9,7 +9,7 @@
 - `sysdm.cpl`: システムのプロパティ
 - `taskmgr`: タスクマネージャー
 
-### Command
+## Command
 
 - `certutil`
 - `chcp (nnn) ex(437) ex(932)`
@@ -18,6 +18,6 @@
 - `netsh`
 - `ping`
 
-### Test
+## Test
 
 - [Test](https://github.com/shiokiriyama/shiokiriyama.github.io/wiki/Test)
