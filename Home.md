@@ -1,21 +1,22 @@
 ### Windows Run
 
-- `calc`
-- `cmd`
-- `control`
-- `msinfo32`
-- `regedit`
-- `sysdm.cpl`
-- `taskmgr`
+- `calc`: 電卓
+- `certmgr`: 証明書
+- `cmd`: コマンドプロンプト
+- `control`: コントロールパネル
+- `msinfo32`: システム情報
+- `regedit`: レジストリエディタ
+- `sysdm.cpl`: システムのプロパティ
+- `taskmgr`: タスクマネージャー
 
 ### Command
 
-- `certutil [-hashfile] (file_path) [hash_algorithm]`
-- `chcp [437][932]`
+- `certutil`
+- `chcp (nnn) ex(437) ex(932)`
 - `ipconfig [/all]`
 - `ipconfig [/flushdns]`
-- `netsh (context) (sub_context) (sub_command)`
-- `ping (target_name)`
+- `netsh`
+- `ping`
 
 ### Test
 
