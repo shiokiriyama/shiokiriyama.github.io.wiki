@@ -9,7 +9,7 @@
 - `sysdm.cpl`: システムのプロパティ
 - `taskmgr`: タスクマネージャー
 
-## Windows Command
+## Windows Commands
 
 - `certutil`
 - `chcp (nnn) ex(437) ex(932)`
